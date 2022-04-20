@@ -1,4 +1,4 @@
-## “element” + “-” + “detail”
+## “object” + “-” + “detail”
 
 **Examples**
 
