@@ -23,9 +23,9 @@ dotnet user-secrets set "ConnectionStrings:ProjectBankDB" "$connectionString"
 
 Sørg for at ef toolet er installeret: dotnet tool install --global dotnet-ef
 
-dotnet ef migrations add {MIGRATION_NAME} -s . --context ProjectBankContext
+dotnet ef migrations add swagster -s . 
 
-dotnet ef database update -s . --context ProjectBankContext
+dotnet ef database update -s . 
 
 # Check DBen ud i Azure Data studio:
 
